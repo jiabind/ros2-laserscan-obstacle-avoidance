@@ -1,0 +1,9 @@
+obstacle_avoid:
+
+  ros__parameters:
+
+    forward_speed: 0.1
+
+    turn_speed: 0.3
+
+    max_turn_time: 4.0
